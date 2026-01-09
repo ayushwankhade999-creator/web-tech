@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nested Flex Example</title>
+  <style>
+    .outer {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-around;
+      background-color: lightgray;
+      padding: 20px;
+    }
+
+    .inner {
+      display: flex;
+      flex-direction: column;
+      background-color: white;
+      padding: 10px;
+      border: 2px solid #333;
+      border-radius: 8px;
+      width: 150px;
+      align-items: center;
+    }
+
+    .box {
+      background-color: skyblue;
+      padding: 10px;
+      margin: 5px;
+      width: 100px;
+      text-align: center;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Nested Flex Example</h2>
+
+  <div class="outer">
+    <!-- Inner Flex Container 1 -->
+    <div class="inner">
+      <div class="box">A1</div>
+      <div class="box">A2</div>
+      <div class="box">A3</div>
+    </div>
+
+    <!-- Inner Flex Container 2 -->
+    <div class="inner">
+      <div class="box">B1</div>
+      <div class="box">B2</div>
+      <div class="box">B3</div>
+    </div>
+
+    <!-- Inner Flex Container 3 -->
+    <div class="inner">
+      <div class="box">C1</div>
+      <div class="box">C2</div>
+      <div class="box">C3</div>
+    </div>
+  </div>
+
+</body>
+</html>

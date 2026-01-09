@@ -1,0 +1,27 @@
+
+<html>
+    <head>
+        <style>
+            .cotainer {
+                width:80%;
+                margin: 0 auto;
+            }
+            .box{
+                width:50%;
+                float: left;
+                padding: 10px;
+                box-sizing: border-box;
+            }
+            </style>
+            </head>
+            <body>
+                <div class = "cotainer">
+                    <div class = "box"
+                    style = "background-color: lightblue;">
+                    box 1</div>
+                    <div class = "box"
+                    style = "background-color: lightcoral;">
+                    box 2 </div>
+                </div>
+            </body>
+</html>

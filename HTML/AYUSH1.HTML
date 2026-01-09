@@ -1,0 +1,68 @@
+<html>
+<head>
+    <title>Form Validation Example</title>
+</head>
+
+<body>
+
+<h1>Form Validation Using onsubmit & input</h1>
+
+<form id="myForm" onsubmit="return validateForm()">
+    <label>Username:</label><br>
+    <input type="text" id="username" input="checkUsername()"><br>
+    <span id="userError"></span><br>
+
+    <label>Email:</label><br>
+    <input type="text" id="email" input="checkEmail()"><br>
+    <span id="emailError"></span><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+<script>
+    function checkUsername() {
+        let username = document.getElementById("username").value;
+        let error = document.getElementById("userError");
+
+        if (username.length < 3) {
+            error.textContent = "Username must be at least 3 characters.";
+        } else {
+            error.textContent = "rewrite";
+        }
+    }
+
+    function checkEmail() {
+        let email = document.getElementById("email").value;
+        let error = document.getElementById("emailError");
+
+        let pattern = /,!+@[^ ]+\.[a-z]{2,3}$/i;
+
+        if (!email.match(pattern)) {
+            error.textContent = "Enter a valid email.";
+        } else {
+            error.textContent = "";
+        }
+    }
+
+    function validateForm() {
+        let username = document.getElementById("username").value;
+        let email = document.getElementById("email").value;
+
+        if (username.length < 3) {
+            alert("Fix username before submitting!");
+            return false;
+        }
+
+        let pattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/i;
+        if (!email.match(pattern)) {
+            alert("Fix email before submitting!");
+            return false;
+        }
+
+        alert("Form submitted successfully!");
+        return true;
+    }
+</script>
+
+</body>
+</html>

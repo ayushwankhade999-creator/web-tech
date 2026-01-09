@@ -1,0 +1,28 @@
+<html>
+    <head>
+        <title>my first web page</title>
+    </head>
+    <body>
+        <p>click of this link for better information</p>
+        <a href="c:\Users\Public\Desktop\Google Chrome.lnk">XYZ</a>
+        <img src="c:\Users\LENOVO\Pictures\Screenshots\Screenshot 2025-10-25 160220.png">
+        <ul>
+            <li>online platform</li>
+            <ol>
+                <ol type="1">
+                <li>flipkart</li>
+                <li>meesho</li>
+                <li>shopsy</li>
+                <li>myntra</li>
+            </ol>
+            <li>products</li>
+            <ol>
+                <ol type="A">
+                    <li>t shirt</li>
+                    <li>shirt</li>
+                    <li>jeans</li>
+                    <li>jacket</li>
+            </ol>
+        </ul>
+    </body>
+</html>
